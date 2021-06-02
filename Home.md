@@ -1,6 +1,6 @@
 Welcome to the DJAPP wiki!
 
-Here I'll provide the steps to the development phase of this project. 
+Here I'll provide the steps to the development phase of this project:
 
 1. User interface and Search filters (72 hours coding) + (72 hours learning):
 
