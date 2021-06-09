@@ -27,6 +27,12 @@ B: Visual testing will be done using an online medium, again due to Linux incomp
 1.5 Final Prototype in Swift. 
 https://www.youtube.com/watch?v=FcsY1YPBwzQ - 3 hour swift introduction.
 https://www.youtube.com/watch?v=F2ojC6TNwws - 3 hour SwiftUI introduction (Optional?). 
+https://www.youtube.com/watch?v=FcsY1YPBwzQ - UI development.
+https://www.youtube.com/watch?v=09TeUXjzpKs - More UI Development. 
+https://www.apple.com/uk/swift/playgrounds/ - IOS Interactive Game to learn Swift.
+https://developer.apple.com/swift/ - Official Swift Documentation.
+https://www.jdoodle.com/execute-swift-online/ - Online Swift Viewer (Doesn't view apps)
+
 
 
 2. Database (Server side).
