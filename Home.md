@@ -6,12 +6,28 @@ Here I'll provide the steps to the development phase of this project:
 
 1.1 Outline of the user interface and search filter logic (client-server technical scenario)
 
+Scenario A: Client enters a hosts or performers name > Results appear from most similar to least similar that contain at least one similar input (word or name).
+
+Scenario A-2: Client filters results by availability, rating, price (low to high or high to low), music type, location. The server responds after reading data stored on the database and rearranges displayed results accordingly. 
+
+Scenario B: Client loads the hosts or performers page for the first time. Server shows trending performers or hosts within their area or preferred profile associated music genre.
+
+Scenario B-2: Client loads the hosts or performers page after x number of bookings. Server shows high rating performers or hosts related to Client's previous bookings. 
+
 1.2 Documentation and Testing.
 1.2.1 Finding a medium to visually test the IOS app. 
+A: Coding will be done using visual studio due to Linux incompatibility with IOS software (temporary).
+B: Visual testing will be done using an online medium, again due to Linux incompatibility with IOS software (temporary).
 
-1.3 Flowcharts and In-depth Pseudocode
-1.4 (Optional) Java Prototype.
+1.3 Flowcharts and Pseudo-code
+1.3.1 After a visual view of the app is feasible. 
+
+1.4 (Optional) Java Prototype. - Skip (?)
+
 1.5 Final Prototype in Swift. 
+https://www.youtube.com/watch?v=FcsY1YPBwzQ - 3 hour swift introduction.
+https://www.youtube.com/watch?v=F2ojC6TNwws - 3 hour SwiftUI introduction (Optional?). 
+
 
 2. Database (Server side).
 
