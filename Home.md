@@ -32,3 +32,5 @@ https://www.youtube.com/watch?v=F2ojC6TNwws - 3 hour SwiftUI introduction (Optio
 2. Database (Server side).
 
 3. TBA....
+
+?. Enrolling App on App Store (Requires subscription to the apple developer program).
