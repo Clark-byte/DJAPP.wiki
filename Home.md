@@ -1,4 +1,4 @@
-Welcome to the DJAPP wiki!
+Welcome to the wiki for the application known as DJAPP:
 
 Here I'll provide the steps to the development phase of this project:
 
@@ -37,6 +37,8 @@ https://www.jdoodle.com/execute-swift-online/ - Online Swift Viewer (Doesn't vie
 
 2. Database (Server side).
 
-3. TBA....
+3. Client to Client messages:
+
+4. TBA....
 
 ?. Enrolling App on App Store (Requires subscription to the apple developer program).
